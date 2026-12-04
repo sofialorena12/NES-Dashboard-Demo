@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--navy:#0d315b;--ink:#153253;--muted:#70839b;--blue:#15528d;--bg:#f5f8fc;--teal:#26aeb8;--red:#d8595e}
+html,body,[data-testid="stAppViewContainer"]{font-family:Inter,"Segoe UI",Arial,sans-serif!important}
+.stApp{background:radial-gradient(ellipse at 12% -7%,#e4f0ff 0%,transparent 34%),#f5f8fc}
+.block-container{max-width:1600px!important;padding-top:1rem!important;padding-bottom:3rem!important}
+[data-testid="stHeader"]{background:transparent!important}
+[data-testid="stSidebar"]{background:#edf4fb}
+.nes-banner{background:linear-gradient(110deg,#164e83,#0a2a50 84%);border-radius:16px;color:white;padding:19px 26px;margin:5px 0 19px;box-shadow:0 7px 22px #0a305228;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.nes-brand{display:flex;align-items:center;gap:15px}
+.nes-mark{display:flex;align-items:end;gap:5px;width:38px;height:37px}
+.nes-mark i{width:9px;border-radius:3px 3px 0 0;background:#fff;display:block}
+.nes-mark i:nth-child(1){height:15px}.nes-mark i:nth-child(2){height:24px}.nes-mark i:nth-child(3){height:36px}
+.nes-brand-name{font-size:27px;font-weight:800;line-height:1;letter-spacing:-.6px}
+.nes-brand-detail{font-size:12px;opacity:.84;margin-top:7px}
+.nes-banner-pill{border:1px solid #ffffff28;background:#ffffff14;border-radius:12px;padding:10px 15px;font-size:12px;font-weight:700;white-space:nowrap}
+.nes-page-heading h1{font-size:29px;color:#0d3160;letter-spacing:-.65px;line-height:1.16;font-weight:800;margin:2px 0 4px}
+.nes-page-heading p{font-size:13px;color:#657e98;margin:0 0 13px}
+.nes-section-title{display:flex;align-items:center;gap:9px;font-weight:800;color:#113766;font-size:16px;letter-spacing:-.2px;margin-bottom:1px}
+.nes-section-ico{font-size:22px;color:#1b76ba}
+.nes-section-sub{color:#6b7f97;font-size:12px;margin:2px 0 9px 31px}
+.nes-filter-caption{color:#54708d;font-size:12px;margin-top:12px}
+.nes-preview{border-radius:11px;padding:11px 14px;background:#fff9e9;border:1px solid #f0dfb5;color:#825e25;font-size:12px;margin:7px 0 15px}
+.nes-alert{border-radius:11px;padding:9px 12px;background:#eaf3fe;border:1px solid #d2e5f9;color:#245684;font-size:12px;margin:5px 0 12px}
+.nes-kpi{position:relative;min-height:157px;background:white;border:1px solid #e2ebf5;border-radius:15px;padding:18px 19px;box-shadow:0 5px 18px #15385f13;overflow:hidden;margin-bottom:7px}
+.nes-kpi:after{content:"";position:absolute;right:-45px;bottom:-82px;width:158px;height:158px;background:#e4effc8c;border-radius:50%;pointer-events:none}
+.nes-kpi.amber:after{background:#fff1d77a}.nes-kpi.green:after{background:#e0f6eb80}.nes-kpi.red:after{background:#fde4e67a}
+.nes-kpi-main{display:flex;align-items:flex-start;gap:13px;z-index:1;position:relative}
+.nes-kpi-icon{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;background:#eef5ff;color:#14558d;flex:none}
+.nes-kpi.amber .nes-kpi-icon{background:#fff4e4;color:#bc8321}.nes-kpi.green .nes-kpi-icon{background:#e7f7ef;color:#16875a}.nes-kpi.red .nes-kpi-icon{background:#fff0ef;color:#ce4d58}
+.nes-kpi-label{font-size:12px;font-weight:800;color:#233f61}
+.nes-kpi-value{font-size:29px;font-weight:800;color:#0d2e54;line-height:1.2;letter-spacing:-.65px;margin:3px 0}
+.nes-kpi-sub{font-size:11px;color:#71839a}
+.nes-kpi-target{font-size:10px;border:1px solid #edcb89;background:#fff8e9;color:#8e6524;padding:3px 7px;border-radius:7px;display:inline-block;margin-top:5px;font-weight:700}
+.nes-delta{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:10px;padding:6px 9px;border-radius:9px;margin-top:12px;position:relative;z-index:1;background:#eef3f8;color:#668095;white-space:normal}
+.nes-delta.good{background:#e8f7ef;color:#18885c}.nes-delta.bad{background:#fff0ee;color:#bf4850}.nes-delta.neutral{background:#ebf3fc;color:#356b9d}
+.nes-insights{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:12px;margin:12px 0 0}
+.nes-insight{border-left:3px solid #2a6da6;background:#eef5ff;border-radius:9px;padding:14px 15px;min-height:100px}
+.nes-insight h4{font-size:13px;font-weight:800;color:#153e6c;margin:0 0 7px}
+.nes-insight p{font-size:12px;line-height:1.55;color:#324c67;margin:0}
+.nes-insight.warn{border-color:#e6a53c;background:#fff7e7}.nes-insight.danger{border-color:#d85b61;background:#fff0f1}
+.nes-footnote{font-size:11px;color:#7a91a9;margin-top:9px}
+.nes-placeholder{background:linear-gradient(100deg,#f0f6fc,#fff);border:1px dashed #b6cbe2;padding:18px;border-radius:13px;color:#395b7b;margin:14px 0}
+.nes-placeholder strong{color:#153e69}
+.nes-stat-small{font-size:11px;color:#6a849f}
+div[data-testid="stVerticalBlockBorderWrapper"]>div{border-color:#e3ebf4!important;border-radius:16px!important;box-shadow:0 5px 18px #17406510!important;background:white!important}
+div[data-testid="stPopover"] button{background:linear-gradient(120deg,#1c5793,#114274)!important;color:white!important;border-radius:10px!important;border:0!important;font-weight:700!important}
+div[data-testid="stPopover"] button:hover{background:#236ba6!important}
+div[data-testid="stPlotlyChart"]{background:white;border-radius:8px}
+@media(max-width:930px){.nes-insights{grid-template-columns:1fr}.nes-banner-pill{display:none}.nes-brand-name{font-size:22px}.nes-page-heading h1{font-size:23px}}
+
+/* EXECUTIVE OVERVIEW V4 — diselaraskan dengan JPG final pengguna (16 Nov 2026). */
+[data-testid="stHeader"]{height:0!important;visibility:hidden!important}
+.stApp{background:radial-gradient(ellipse at 45% 7%,#f6fbff 0%,#e6f3ff 62%,#e6f1fd 100%)!important}
+.block-container{max-width:1920px!important;padding:0 1.75rem 2rem!important}
+[data-testid="stMainBlockContainer"]>[data-testid="stVerticalBlock"]{gap:.48rem!important}
+.nes-banner{height:62px;min-height:62px;box-sizing:border-box;margin:0 -1.75rem!important;
+  padding:8px 2.4rem 8px!important;border-radius:0!important;box-shadow:none!important;
+  background:linear-gradient(100deg,#0b2c55,#133965 65%,#092448)!important}
+.nes-brand{gap:17px}
+.nes-mark{width:41px;height:42px;gap:5px}
+.nes-mark i{width:10px;border-radius:2px 2px 0 0}
+.nes-mark i:nth-child(1){height:15px}.nes-mark i:nth-child(2){height:25px}.nes-mark i:nth-child(3){height:39px}
+.nes-brand-name{font-size:27px;line-height:.98;letter-spacing:-.45px}
+.nes-brand-detail{font-size:14px;opacity:.95;margin-top:2px;font-weight:600}
+.nes-banner-pill{font-size:15px;font-weight:600;padding:8px 18px;border:1.2px solid white;border-radius:30px;background:transparent}
+.st-key-nes_custom_navigation{margin: -.48rem -1.75rem 0!important;padding:0 1.75rem!important;
+  background:linear-gradient(90deg,#09254a,#123b69 65%,#0b2b56);height:44px;box-sizing:border-box}
+.st-key-nes_custom_navigation [data-testid="stHorizontalBlock"]{align-items:stretch!important;gap:0!important;height:44px}
+.st-key-nes_custom_navigation [data-testid="stColumn"]{height:44px;min-width:0!important}
+.st-key-nes_custom_navigation [data-testid="stPageLink"]{height:44px!important;margin:0!important}
+.st-key-nes_custom_navigation a{display:flex!important;align-items:center;justify-content:center!important;
+  width:100%!important;height:44px!important;min-height:44px!important;padding:0 7px!important;
+  margin:0!important;border-radius:0!important;color:#fff!important;text-decoration:none!important;
+  font-weight:700!important;font-size:14px!important;gap:8px!important;white-space:nowrap!important}
+.st-key-nes_custom_navigation a:hover{background:#18578c!important;color:#fff!important}
+.st-key-nes_custom_navigation a span,.st-key-nes_custom_navigation a p{color:inherit!important;font-size:inherit!important;font-weight:inherit!important}
+.st-key-nes_custom_navigation [data-testid="stPageLink"] svg{width:21px!important;height:21px!important;color:#fff!important;fill:currentColor}
+.nes-page-heading{display:flex;align-items:center;gap:17px;margin:2px 0 0;min-height:68px}
+.nes-page-heading h1{font-size:30px;font-weight:800;line-height:1.15;color:#0b1c57;letter-spacing:-.6px;margin:0 0 2px}
+.nes-page-heading p{font-size:16px;line-height:1.3;color:#0a2045;font-weight:500;margin:0}
+.nes-heading-bars{width:58px;height:48px;display:flex;align-items:flex-end;gap:8px;flex-shrink:0}
+.nes-heading-bars i{display:block;width:11px;background:#05539b;border-radius:2px 2px 0 0}
+.nes-heading-bars i:nth-child(1){height:18px}.nes-heading-bars i:nth-child(2){height:30px}.nes-heading-bars i:nth-child(3){height:43px}
+.nes-filter-caption{margin:0 0 3px 75px;font-size:11px;font-weight:600;color:#607fa1}
+div[data-testid="stPopover"] button{background:linear-gradient(#0f65ab,#063e85)!important;
+  border:1px solid #0a4d97!important;border-radius:13px!important;height:51px!important;
+  font-weight:800!important;font-size:19px!important;box-shadow:0 2px 2px #12355c12}
+div[data-testid="stPopover"] button:hover{background:#0a5199!important}
+.nes-kpi{height:157px;min-height:157px;box-sizing:border-box;padding:13px 18px 10px!important;
+  border-radius:16px;border:1px solid #cee0f2;box-shadow:0 3px 7px #143e6920;margin:0!important}
+.nes-kpi:after{width:155px;height:155px;right:-50px;bottom:-91px;background:#dcecffb9}
+.nes-kpi-main{gap:18px}
+.nes-kpi-icon{width:58px;height:58px;flex:none;border-radius:50%;background:#e4f4ff;color:#064b92}
+.nes-kpi-icon svg{width:36px;height:36px}
+.nes-kpi.amber .nes-kpi-icon{background:#fff0db;color:#084b90}
+.nes-kpi.green .nes-kpi-icon{background:#ddf8e9;color:#008a53}
+.nes-kpi.red .nes-kpi-icon{background:#ffe5e9;color:#e12537}
+.nes-kpi.amber:after{background:#fff1dbba}
+.nes-kpi.green:after{background:#def8eaa8}
+.nes-kpi.red:after{background:#ffe4e7b0}
+.nes-kpi-label{font-size:16px;font-weight:800;color:#0b1d53;letter-spacing:-.3px;margin-top:0}
+.nes-kpi-value{font-size:37px;line-height:1.1;font-weight:800;color:#0d2d61;margin:3px 0}
+.nes-kpi-sub{font-size:16px;color:#14325f;line-height:1.1}
+.nes-kpi-target{font-size:12px;color:#161b25;background:#fff1d4;border:1px solid #f0a317;margin-top:4px}
+.nes-delta{font-size:12px;font-weight:700;color:#0c2045;background:#e5f2ff;
+  padding:6px 12px;margin:11px 0 0 75px;border-radius:10px;max-width:calc(100% - 75px)}
+.nes-section-title{font-size:20px;line-height:1.18;font-weight:800;color:#071b56;gap:10px;letter-spacing:-.45px}
+.nes-section-ico{font-size:27px;width:28px;color:#0a559f;line-height:1.15}
+.nes-section-sub{font-size:14px;color:#0e2755;line-height:1.3;margin:3px 0 0 38px}
+div[data-testid="stVerticalBlockBorderWrapper"]>div{border-color:#c8dbed!important;
+  border-radius:17px!important;box-shadow:0 2px 6px #13396320!important;background:white!important}
+div[data-testid="stPlotlyChart"]{margin-top:0!important;margin-bottom:0!important}
+.nes-insights-wrap{width:100%;display:flex;gap:10px;align-items:stretch;
+  background:white;border:1px solid #ccdef1;border-radius:15px;padding:8px 8px 8px 14px;
+  box-shadow:0 2px 6px #14386120;box-sizing:border-box;min-height:100px}
+.nes-insights-heading{width:202px;min-width:202px;display:flex;align-items:center;gap:12px;
+  font-size:23px;line-height:1.05;font-weight:800;color:#071b56}
+.nes-insights-heading svg{width:44px;min-width:44px;height:48px;color:#07549d}
+.nes-insights{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:10px;flex:1;margin:0;min-width:0}
+.nes-insight{border:0!important;border-radius:12px;padding:8px 15px;min-height:76px}
+.nes-insight.blue{background:linear-gradient(100deg,#d7eaff,#cde7ff)}
+.nes-insight.gold{background:linear-gradient(100deg,#fff2ca,#fff0c3)}
+.nes-insight.pink{background:linear-gradient(100deg,#ffe3ea,#ffe0e7)}
+.nes-insight h4{font-size:16px;font-weight:800;color:#0a2151;margin:0 0 2px;line-height:1.15}
+.nes-insight-icon{display:inline-block;min-width:29px;font-size:26px;vertical-align:-3px}
+.nes-insight p{font-size:14px;line-height:1.3;color:#0c2449}
+@media(max-width:1200px){
+ .nes-kpi-label{font-size:13px}.nes-kpi-value{font-size:29px}.nes-kpi-sub{font-size:12px}
+ .nes-kpi-icon{width:43px;height:43px}.nes-kpi-icon svg{width:28px;height:28px}
+ .nes-kpi-main{gap:10px}.nes-delta{margin-left:53px;max-width:calc(100% - 53px);font-size:10px}
+ .nes-insights-heading{width:145px;min-width:145px;font-size:18px}
+ .nes-insight p{font-size:12px}.nes-insight h4{font-size:13px}
+ .st-key-nes_custom_navigation a{font-size:11px!important;gap:4px!important}
+}
+@media(max-width:820px){
+ .block-container{padding:0 1rem 1.5rem!important}
+ .nes-banner{margin:0 -1rem!important}.st-key-nes_custom_navigation{margin:0 -1rem!important;padding:0 1rem!important;overflow-x:auto}
+ .st-key-nes_custom_navigation [data-testid="stHorizontalBlock"]{min-width:1100px}
+ .nes-insights-wrap{flex-direction:column}.nes-insights-heading{width:auto;min-width:0}
+ .nes-insights{grid-template-columns:1fr}
+ .nes-page-heading h1{font-size:24px}.nes-page-heading p{font-size:12px}
+}
+
+/* ================================================================
+   GLOBAL HEADER + TOOLBAR FIX — 17 NOV 2026
+   Berlaku untuk semua 7 halaman, tanpa mengubah grafik dan data.
+   ================================================================ */
+
+/* Header dan navigasi sekarang berada dalam satu shell di app.py.
+   Jangan gunakan margin-top negatif atau tinggi yang memotong isi. */
+.st-key-nes_top_shell {
+  margin: 0 -1.75rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #0b2b55 !important;
+  overflow: visible !important;
+}
+.st-key-nes_top_shell [data-testid="stVerticalBlock"] {
+  gap: 0 !important;
+  row-gap: 0 !important;
+}
+.st-key-nes_top_shell [data-testid="stElementContainer"] {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+.st-key-nes_top_shell .nes-banner {
+  box-sizing: border-box !important;
+  height: auto !important;
+  min-height: 78px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 13px 27px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+}
+.st-key-nes_top_shell .nes-brand {
+  min-width: 0;
+  gap: 14px !important;
+}
+.st-key-nes_top_shell .nes-brand-name {
+  font-size: 25px !important;
+  line-height: 1.12 !important;
+  white-space: normal !important;
+}
+.st-key-nes_top_shell .nes-brand-detail {
+  font-size: 12px !important;
+  line-height: 1.3 !important;
+  margin-top: 3px !important;
+}
+.st-key-nes_top_shell .nes-banner-pill {
+  font-size: 12px !important;
+  line-height: 1.25 !important;
+  padding: 8px 14px !important;
+}
+
+/* Navigasi berada di baris sendiri, di bawah identitas NES. */
+.st-key-nes_top_shell .st-key-nes_custom_navigation {
+  position: relative !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  padding: 0 12px !important;
+  background: #09254a !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scrollbar-width: thin;
+}
+.st-key-nes_top_shell .st-key-nes_custom_navigation [data-testid="stHorizontalBlock"] {
+  min-width: 1190px !important;
+  min-height: 48px !important;
+  height: auto !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+}
+.st-key-nes_top_shell .st-key-nes_custom_navigation [data-testid="stColumn"],
+.st-key-nes_top_shell .st-key-nes_custom_navigation [data-testid="stPageLink"] {
+  min-height: 48px !important;
+  height: auto !important;
+  min-width: 0 !important;
+}
+.st-key-nes_top_shell .st-key-nes_custom_navigation a {
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  width: 100% !important;
+  padding: 0 9px !important;
+  gap: 6px !important;
+  border-radius: 0 !important;
+  white-space: nowrap !important;
+  font-size: 12.5px !important;
+  line-height: 1.2 !important;
+  font-weight: 700 !important;
+  text-overflow: clip !important;
+}
+.st-key-nes_top_shell .st-key-nes_custom_navigation a p,
+.st-key-nes_top_shell .st-key-nes_custom_navigation a span {
+  font-size: inherit !important;
+  line-height: inherit !important;
+}
+.st-key-nes_top_shell .st-key-nes_custom_navigation [data-testid="stPageLink"] svg {
+  width: 17px !important;
+  height: 17px !important;
+  flex-shrink: 0 !important;
+}
+
+/* Toolbar: judul, subtitle, filter aktif, dan tombol tidak lagi
+   memakai elemen yang bisa saling menimpa. */
+.st-key-nes_global_toolbar {
+  box-sizing: border-box !important;
+  padding: 16px 0 12px !important;
+  margin: 0 !important;
+  min-height: 96px !important;
+}
+.st-key-nes_global_toolbar [data-testid="stHorizontalBlock"] {
+  align-items: center !important;
+  gap: 16px !important;
+}
+.st-key-nes_global_toolbar .nes-page-heading {
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+  width: 100% !important;
+  min-height: 0 !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+.st-key-nes_global_toolbar .nes-heading-bars {
+  flex: 0 0 43px !important;
+  width: 43px !important;
+  height: 44px !important;
+  gap: 5px !important;
+}
+.st-key-nes_global_toolbar .nes-heading-bars i {
+  width: 9px !important;
+}
+.st-key-nes_global_toolbar .nes-heading-bars i:nth-child(1) { height: 16px !important; }
+.st-key-nes_global_toolbar .nes-heading-bars i:nth-child(2) { height: 27px !important; }
+.st-key-nes_global_toolbar .nes-heading-bars i:nth-child(3) { height: 40px !important; }
+.st-key-nes_global_toolbar .nes-heading-copy {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 3px !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+.st-key-nes_global_toolbar .nes-page-heading h1 {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: clamp(23px, 2vw, 30px) !important;
+  line-height: 1.2 !important;
+  letter-spacing: -.4px !important;
+  overflow-wrap: anywhere !important;
+}
+.st-key-nes_global_toolbar .nes-page-heading p {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+  overflow-wrap: anywhere !important;
+}
+.st-key-nes_global_toolbar .nes-filter-caption {
+  margin: 3px 0 0 !important;
+  padding: 0 !important;
+  font-size: 11px !important;
+  line-height: 1.4 !important;
+  font-weight: 600 !important;
+  overflow-wrap: anywhere !important;
+}
+.st-key-nes_global_toolbar [data-testid="stPopover"] button {
+  min-height: 44px !important;
+  height: 44px !important;
+  padding: 0 12px !important;
+  border-radius: 11px !important;
+  font-size: 14px !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+}
+
+/* Beri ruang yang konsisten antara toolbar, KPI, dan grafik. */
+[data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] {
+  gap: .72rem !important;
+  row-gap: .72rem !important;
+}
+
+@media (max-width: 1050px) {
+  .st-key-nes_top_shell .nes-brand-name { font-size: 22px !important; }
+  .st-key-nes_top_shell .nes-brand-detail { font-size: 11px !important; }
+  .st-key-nes_top_shell .nes-banner-pill { display: none !important; }
+  .st-key-nes_global_toolbar .nes-page-heading h1 { font-size: 23px !important; }
+}
+@media (max-width: 820px) {
+  .st-key-nes_top_shell { margin: 0 -1rem !important; }
+  .st-key-nes_top_shell .nes-banner { padding: 12px 18px !important; }
+  .st-key-nes_top_shell .st-key-nes_custom_navigation { padding: 0 6px !important; }
+  .st-key-nes_global_toolbar { padding: 12px 0 10px !important; }
+  .st-key-nes_global_toolbar .nes-page-heading h1 { font-size: 21px !important; }
+  .st-key-nes_global_toolbar .nes-page-heading p { font-size: 12px !important; }
+  .st-key-nes_global_toolbar .nes-filter-caption { font-size: 10px !important; }
+}
+
+/* Compact global filter — scoped to popup content. */
+.st-key-nes_compact_filter [data-testid="stVerticalBlock"] { gap: .35rem !important; }
+.st-key-nes_compact_filter .nes-filter-label { font-size: 12px; font-weight: 650; color: #103660; margin: 2px 0 0; }
+.st-key-nes_compact_filter [data-testid="stExpander"] details { border: 1px solid #d2dfeb; border-radius: 7px; background: #fff; }
+.st-key-nes_compact_filter [data-testid="stExpander"] summary { padding: .35rem .6rem; min-height: 32px; color: #103660; }
+.st-key-nes_compact_filter [data-testid="stCheckbox"] label { min-height: 24px; }
+.st-key-nes_compact_filter [data-testid="stCheckbox"] p { font-size: 12px; }
+.st-key-nes_compact_filter [data-testid="stButton"] button { min-height: 32px !important; padding: .25rem .55rem !important; font-size: 12px !important; border-radius: 7px !important; }
+.st-key-nes_compact_filter [data-testid="stButton"] button[kind="secondary"] { background: #fff !important; color: #103660 !important; border: 1px solid #d2dfeb !important; }
